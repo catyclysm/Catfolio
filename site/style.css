@@ -264,7 +264,7 @@ footer a:hover { color: var(--paper); }
 
 /* scattered polaroids: drag to move, click to zoom, mouse to tilt */
 .about { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(300px, .85fr); gap: 5vw; align-items: start; }
-.scatter { position: relative; aspect-ratio: 1 / 1.35; max-width: 540px; width: 100%; justify-self: center; margin-top: 20px; }
+.scatter { position: relative; aspect-ratio: 1 / 1.55; max-width: 540px; width: 100%; justify-self: center; margin-top: 20px; }
 /* standard instant-film proportions: square photo, thin border on three sides, deep strip below */
 .polaroid { position: absolute; left: var(--x); top: var(--y); width: 40%; padding: 2.7% 2.7% 0; border: 0; background: #f8f7f3; font: inherit; color: inherit; cursor: grab; touch-action: none; user-select: none; -webkit-user-select: none; box-shadow: 0 14px 30px -10px rgba(20,16,8,.4), 0 1px 3px rgba(20,16,8,.2); transform: rotate(var(--r)); transition: transform .4s cubic-bezier(.2,.8,.2,1), box-shadow .4s; will-change: transform; }
 .polaroid.tilt { transition-duration: .12s; }
