@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>LSAC redesign — Catherine Yang</title>
+  <meta name="description" content="Case study: an independent redesign of the LSAC applicant portal that helps applicants navigate a complex, high-stakes process with more clarity, confidence and autonomy.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@800&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="index.html"><img src="assets/name.png" alt="Catherine Yang"></a>
+    <nav>
+      <a href="about.html">About</a><a href="index.html#works">Work</a><a href="index.html#experience">Experience</a><a href="index.html#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main class="cs">
+    <!-- ───────── intro ───────── -->
+    <header class="cs-top">
+      <p class="eyebrow">Case study 02 · Independent redesign</p>
+      <h1>How might we help applicants navigate a complex, high-stakes application process with more clarity, confidence, and autonomy?</h1>
+    </header>
+    <div class="cs-marquee" aria-hidden="true"><div class="cs-marquee__track"><b>LSAC</b><b>LSAC</b><b>LSAC</b><b>LSAC</b><b>LSAC</b><b>LSAC</b><b>LSAC</b><b>LSAC</b><b>LSAC</b><b>LSAC</b><b>LSAC</b><b>LSAC</b><b>LSAC</b><b>LSAC</b><b>LSAC</b><b>LSAC</b><b>LSAC</b><b>LSAC</b><b>LSAC</b><b>LSAC</b></div></div>
+    <div class="cs-hero"><div class="frame "><i></i><img src="assets/lsac/after-maya.jpg" alt="Redesigned LSAC dashboard greeting an applicant, with a “Needs your action” list on the left and shared credentials on the right"></div></div>
+
+    <nav class="cs-nav" aria-label="Case study sections">
+      <a class="cs-nav__live" href="https://lsac-five.vercel.app/" target="_blank" rel="noopener">Live Website</a>
+      <a href="#overview">Overview</a><a href="#users">Users</a><a href="#solutions">Solutions</a><a href="#final">Final Design</a>
+    </nav>
+
+    <!-- ───────── overview ───────── -->
+    <section class="cs-sec cs-split" id="overview">
+      <div class="cs-label"><span>Overview</span></div>
+      <div class="cs-body">
+        <p class="reveal">The Law School Admission Council (LSAC) serves as the central platform through which prospective law students navigate the admissions process, from registering for the LSAT and assembling academic credentials to submitting applications to individual law schools.</p>
+        <p class="reveal">Despite its importance, the existing platform places the responsibility for understanding, organizing, and tracking the application process on applicants themselves.</p>
+        <p class="reveal">Having navigated the law school application process firsthand, I wanted to redesign the platform around the needs of its users. My goal was not simply to modernize LSAC's visual identity, but to fundamentally reconsider how applicants interact with a complex, multi-stage process.</p>
+        <dl class="cs-meta cs-meta--4 reveal">
+          <div><dt>Project type</dt><dd>Independent conceptual website redesign</dd></div>
+          <div><dt>Role</dt><dd>UI/UX Designer</dd></div>
+          <div><dt>Industry</dt><dd>Education Technology</dd></div>
+          <div><dt>Focus</dt><dd>Information Architecture, Workflow Optimization, Human-Centered Design</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- ───────── before / after ───────── -->
+    <section class="cs-sec cs-wide" id="before-after">
+      <div class="cs-pair">
+        <figure class="cs-fig "><div class="frame "><i></i><video src="assets/lsac/before.mp4" poster="assets/lsac/before-home.jpg" muted loop playsinline preload="none" aria-label="Screen recording of the existing LSAC applicant site: a home page of four icon links, then long text-heavy pages for the LSAT, credentials and applying"></video></div><figcaption><b>Before</b> · the existing LSAC site</figcaption></figure>
+        <figure class="cs-fig "><div class="frame "><i></i><video src="assets/lsac/after-maya.mp4" poster="assets/lsac/after-maya.jpg" muted loop playsinline preload="none" aria-label="Screen recording of the redesigned dashboard for an active applicant, scrolling from outstanding tasks to the application cards"></video></div><figcaption><b>After</b> · the redesign</figcaption></figure>
+      </div>
+    </section>
+
+    <!-- ───────── problems ───────── -->
+    <section class="cs-sec cs-split" id="problems">
+      <div class="cs-label"><span>Problems</span><em>(01)</em></div>
+      <div class="cs-body">
+        <h2 class="reveal">Applying to law school is already complicated. The interface shouldn't make it more complicated.</h2>
+        <ol class="cs-cards cs-cards--3">
+          <li class="reveal"><span>01</span><h3>Fragmented information architecture</h3><p>Related information is distributed across different navigation categories, requiring applicants to move between pages to figure out their application status and outstanding requirements.</p></li>
+          <li class="reveal"><span>02</span><h3>Lack of actionable guidance</h3><p>The existing homepage is a big, confusing collection of visually similar links. It doesn't clearly communicate what an applicant should do next, which tasks require immediate attention, or which actions can wait.</p></li>
+          <li class="reveal"><span>03</span><h3>Excessive cognitive load</h3><p>Applicants must independently remember deadlines, interpret administrative terminology, distinguish between shared and school-specific requirements, and piece together information across different sections of the platform.</p></li>
+        </ol>
+      </div>
+    </section>
+    <section class="cs-sec cs-wide">
+      <div class="cs-trio">
+        <figure class="cs-fig "><div class="frame "><i></i><img src="assets/lsac/before-home.jpg" alt="Existing LSAC home page: four similar icon links, a promotional banner and an account profile box" loading="lazy"></div><figcaption>The existing home page</figcaption></figure>
+        <figure class="cs-fig "><div class="frame "><i></i><img src="assets/lsac/before-lsat.jpg" alt="Existing LSAC page about the LSAT: dense paragraphs beside columns of links" loading="lazy"></div><figcaption>The LSAT page</figcaption></figure>
+        <figure class="cs-fig "><div class="frame "><i></i><img src="assets/lsac/before-applying.jpg" alt="Existing “Applying to Law Schools” page: rows of action links above long instructions" loading="lazy"></div><figcaption>Applying to law schools</figcaption></figure>
+      </div>
+    </section>
+
+    <!-- ───────── opportunity + goals ───────── -->
+    <section class="cs-sec cs-quote" id="opportunity">
+      <p class="eyebrow reveal">Opportunity (02)</p>
+      <blockquote class="reveal">How might we help applicants navigate a complex, high-stakes application process with more clarity, confidence, and autonomy?</blockquote>
+    </section>
+    <section class="cs-sec cs-split" id="goals">
+      <div class="cs-label"><span>Goals</span><em>(03)</em></div>
+      <div class="cs-body">
+        <ol class="cs-goals">
+          <li class="reveal"><span><b>Clarity:</b> Make requirements, application statuses, and next steps immediately understandable.</span></li>
+          <li class="reveal"><span><b>Efficiency:</b> Reduce unnecessary navigation and the mental effort required to manage multiple applications.</span></li>
+          <li class="reveal"><span><b>Accessibility:</b> Make institutional information, financial assistance, and administrative requirements easier to discover and interpret.</span></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ───────── users ───────── -->
+    <section class="cs-sec cs-split" id="users">
+      <div class="cs-label"><span>Designing the users</span><em>(04)</em></div>
+      <div class="cs-body">
+        <p class="reveal">Rather than designing a single static experience, I developed two representative applicant scenarios based on different stages of the application journey.</p>
+        <ol class="cs-cards cs-cards--2">
+          <li class="reveal"><span>The first-time applicant</span><h3>Jordan</h3><p>Jordan is preparing to apply to law school but has not yet completed the foundational requirements. Jordan needs to understand how the application process works, how to take the LSAT, what the Credential Assembly Service is, which requirements apply to every school, and what to prioritize before spending money or submitting applications.</p><p class="cs-need"><b>Primary need:</b> Orientation and guidance.</p></li>
+          <li class="reveal"><span>The active applicant</span><h3>Maya</h3><p>Maya is managing multiple law school applications simultaneously. She has already completed several foundational requirements, including the LSAT, but needs to track outstanding tasks, deadlines, recommendations, payments, and submission statuses. Maya does not need another introduction to the application process. She needs an efficient way to identify and resolve outstanding requirements.</p><p class="cs-need"><b>Primary need:</b> Prioritization and oversight.</p></li>
+        </ol>
+        <p class="reveal" style="margin-top: 24px;">These two scenarios informed the development of an adaptive dashboard that changes according to the applicant's progress.</p>
+      </div>
+    </section>
+
+    <!-- ───────── design solutions ───────── -->
+    <div id="solutions"></div>
+    <section class="cs-sec cs-sol">
+      <p class="eyebrow reveal">Solution (01)</p>
+      <h2 class="reveal">An adaptive dashboard</h2>
+      <div class="cs-cols reveal">
+        <p>The redesigned dashboard responds to different users’ needs depending on their stage in the application process. For new applicants, the dashboard presents a guided five-step roadmap, with concise explanations of each steps’ purpose and what direct action the user needs to take.</p>
+        <p>For active applicants, the experience transitions into a centralized application management dashboard, emphasizing outstanding tasks, shared credentials, deadlines, and individual application progress.</p>
+      </div>
+      <div class="cs-pair">
+        <figure class="cs-fig "><div class="frame "><i></i><video src="assets/lsac/after-jordan.mp4" poster="assets/lsac/after-jordan.jpg" muted loop playsinline preload="none" aria-label="Screen recording of the dashboard for Jordan, a new applicant: a five-step path to applying, then the fee waiver dialog"></video></div><figcaption><b>Jordan</b> · a guided five-step roadmap</figcaption></figure>
+        <figure class="cs-fig "><div class="frame "><i></i><img src="assets/lsac/after-maya.jpg" alt="Dashboard for Maya, an active applicant: outstanding tasks, shared credentials and application counts" loading="lazy"></div><figcaption><b>Maya</b> · a centralized application management dashboard</figcaption></figure>
+      </div>
+    </section>
+
+    <section class="cs-sec cs-sol">
+      <p class="eyebrow reveal">Solution (02)</p>
+      <h2 class="reveal">Turning information into action</h2>
+      <div class="cs-cols cs-cols--media reveal">
+        <p>A centralized “Needs your action” section. Rather than requiring applicants to independently investigate each application's status, the dashboard surfaces outstanding tasks and prioritizes them by deadline. Each task identifies the affected school, provides relevant deadline information, and presents a contextual call to action. The applicant no longer needs to guess what they’re missing for any application.</p>
+        <figure class="cs-fig cs-fig--card"><img src="assets/lsac/after-action.jpg" alt="“Needs your action” panel listing five tasks, each naming the school, its deadline and one button such as Continue, Assign letter or Pay $45" loading="lazy"><figcaption>Tasks sorted by soonest deadline, each with its school and one action</figcaption></figure>
+      </div>
+    </section>
+
+    <section class="cs-sec cs-sol">
+      <p class="eyebrow reveal">Solution (03)</p>
+      <h2 class="reveal">Centralizing shared credentials</h2>
+      <div class="cs-cols cs-cols--media reveal">
+        <div>
+          <p>Many application requirements, including LSAT scores, CAS subscriptions, transcripts, and recommendation letters, are shared across multiple law school applications. The redesigned dashboard consolidates these requirements into a dedicated shared credentials panel, reducing the need to repeatedly navigate between individual application pages.</p>
+          <p>This establishes a clearer distinction between requirements managed centrally and requirements that must be fulfilled for individual schools.</p>
+        </div>
+        <figure class="cs-fig cs-fig--card"><img src="assets/lsac/after-shared.jpg" alt="Shared credentials panel: LSAT, CAS subscription and transcripts marked complete, letters of recommendation waiting on two letters" loading="lazy"><figcaption>The shared credentials panel on the dashboard</figcaption></figure>
+      </div>
+      <figure class="cs-fig cs-fig--big"><div class="frame "><i></i><img src="assets/lsac/after-credentials.jpg" alt="Credentials page: LSAT score, CAS subscription and transcripts, each collected once and sent to every school" loading="lazy"></div><figcaption>The Credentials page: everything collected once and sent to all schools</figcaption></figure>
+    </section>
+
+    <section class="cs-sec cs-sol">
+      <p class="eyebrow reveal">Solution (04)</p>
+      <h2 class="reveal">Simplifying multi-school application management</h2>
+      <div class="cs-cols reveal">
+        <p>Individual applications are represented through modular cards that communicate progress, deadlines, application type, and the next required action. Visual progress indicators allow applicants to assess their overall progress without opening each application individually.</p>
+        <p>Applications can also be filtered by status and sorted by deadline, making the interface more useful as the number of applications increases. The card-based design prioritizes information relevant to decision-making while allowing applicants to access additional details when necessary.</p>
+      </div>
+      <div class="cs-pair">
+        <figure class="cs-fig "><div class="frame "><i></i><img src="assets/lsac/after-apps.jpg" alt="Application cards on the dashboard: each school shows a progress ring, its next step and a due date" loading="lazy"></div><figcaption>Cards with a progress ring, the next step and the deadline</figcaption></figure>
+        <figure class="cs-fig "><div class="frame "><i></i><img src="assets/lsac/after-applications.jpg" alt="Applications page with status filters, search and sort above the school cards" loading="lazy"></div><figcaption>Filter by status, sort by deadline</figcaption></figure>
+      </div>
+    </section>
+
+    <!-- ───────── final design ───────── -->
+    <section class="cs-sec cs-final" id="final">
+      <p class="eyebrow reveal">Final design</p>
+      <figure class="cs-fig cs-fig--big"><div class="frame "><i></i><video src="assets/lsac/after-walkthrough.mp4" poster="assets/lsac/after-jordan.jpg" muted loop playsinline preload="none" aria-label="One-minute screen recording walking through the redesign: switching between the two applicants, the dashboard, testing, credentials, resources and applications pages"></video></div><figcaption>A walkthrough of the redesign, switching between Jordan and Maya</figcaption></figure>
+      <div class="page__actions"><a class="btn" href="https://lsac-five.vercel.app/" target="_blank" rel="noopener">Live Website <span>↗</span></a></div>
+    </section>
+
+    <!-- ───────── reflection ───────── -->
+    <section class="cs-sec cs-split" id="reflection">
+      <div class="cs-label"><span>Reflection</span></div>
+      <div class="cs-body">
+        <p class="reveal">The complexity of law school admissions can’t be eliminated through interface design alone. However, thoughtful design can reduce the burden of navigating that complexity. Rather than introducing more cognitive load with site animations, I opted for a look that can provide institutional credibility with a simple, approachable product experience.</p>
+        <p class="reveal">By shifting the platform from a horrid mess of ugly links and 1,000,000 menus toward an adaptive, action-oriented experience, I tried to give applicants greater control over the overwhelming and scary process of applying to law school.</p>
+        <p class="cs-takeaway reveal">Good design should allow applicants to focus their energy on the quality of their applications, not on figuring out how to submit them.</p>
+      </div>
+    </section>
+
+    <!-- ───────── next ───────── -->
+    <section class="cs-sec cs-next">
+      <p class="eyebrow">Previous case study</p>
+      <a href="insomniac.html"><b>Insomniac redesign:</b> Translating immersive experiences into digital <span>↗</span></a>
+    </section>
+  </main>
+
+  <section class="contact">
+    <p class="eyebrow">Contact</p>
+    <h2>hmu</h2>
+    <a class="mail" href="mailto:catherineyang0610@gmail.com">catherineyang0610@gmail.com</a>
+    <footer>
+      <span>© 2026 Catherine Yang · Los Angeles, CA</span>
+      <span><a href="https://www.linkedin.com/in/cyang2705" target="_blank" rel="noopener">LinkedIn</a> · <a href="#">Résumé</a></span>
+      <a href="index.html">Back to home ↑</a>
+    </footer>
+  </section>
+  <script src="main.js"></script>
+</body>
+</html>

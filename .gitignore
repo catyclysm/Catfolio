@@ -1,0 +1,17 @@
+.DS_Store
+__pycache__/
+*.blend1
+.claude/
+# The earlier 3D character pipeline is not part of the site. Delete the next two lines to include it.
+blender/
+site/assets/cat.glb
+
+# Superseded images no longer used by any page (kept on disk only)
+site/assets/about/polaroid-classroom.jpg
+site/assets/about/path-wilshire.jpg
+site/assets/creativity-1.jpg
+site/assets/creativity-2.jpg
+site/assets/creativity-3.jpg
+site/assets/creativity-5.jpg
+site/assets/creativity-5-v2.jpg
+site/assets/curiosity-lo.png

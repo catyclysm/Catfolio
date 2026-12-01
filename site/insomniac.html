@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Insomniac redesign — Catherine Yang</title>
+  <meta name="description" content="Case study: an independent redesign of Insomniac that makes its identity and products more accessible, discoverable and memorable.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@800&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="index.html"><img src="assets/name.png" alt="Catherine Yang"></a>
+    <nav>
+      <a href="about.html">About</a><a href="index.html#works">Work</a><a href="index.html#experience">Experience</a><a href="index.html#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main class="cs">
+    <!-- ───────── intro ───────── -->
+    <header class="cs-top">
+      <p class="eyebrow">Case study 01 · Independent redesign</p>
+      <h1>How might we make Insomniac's identity and products more accessible, discoverable, and memorable?</h1>
+    </header>
+    <div class="cs-marquee" aria-hidden="true"><div class="cs-marquee__track"><img src="assets/insomniac/logo.svg" alt=""><img src="assets/insomniac/logo.svg" alt=""><img src="assets/insomniac/logo.svg" alt=""><img src="assets/insomniac/logo.svg" alt=""><img src="assets/insomniac/logo.svg" alt=""><img src="assets/insomniac/logo.svg" alt=""><img src="assets/insomniac/logo.svg" alt=""><img src="assets/insomniac/logo.svg" alt=""><img src="assets/insomniac/logo.svg" alt=""><img src="assets/insomniac/logo.svg" alt=""><img src="assets/insomniac/logo.svg" alt=""><img src="assets/insomniac/logo.svg" alt=""></div></div>
+    <div class="cs-hero"><div class="frame "><i></i><img src="assets/insomniac/after-hero.jpg" alt="Redesigned Insomniac home page: aerial night-time festival footage under the headline “Where electronic music comes to life”"></div></div>
+
+    <nav class="cs-nav" aria-label="Case study sections">
+      <a class="cs-nav__live" href="https://insomniac-mu.vercel.app/" target="_blank" rel="noopener">Live Website</a>
+      <a href="#overview">Overview</a><a href="#research">Research</a><a href="#solutions">Solutions</a><a href="#final">Final Design</a>
+    </nav>
+
+    <!-- ───────── overview ───────── -->
+    <section class="cs-sec cs-split" id="overview">
+      <div class="cs-label"><span>Overview</span></div>
+      <div class="cs-body">
+        <h2 class="reveal">A cohesive introduction to a brand built on immersive experiences</h2>
+        <p class="reveal">Insomniac is an electronic dance music and entertainment company that produces immersive music festivals, concerts, nightlife experiences, and music-related content. Its extensive portfolio includes multiple distinct festival identities, musical genres, and experiences.</p>
+        <p class="reveal">Despite the diversity and immersive nature of its offerings, Insomniac's existing website primarily functions as an event promotion platform rather than a cohesive introduction to its brand and ecosystem. While experienced festivalgoers may already understand the distinctions between its events, newcomers may struggle to understand what Insomniac does, differentiate its offerings, and identify experiences that align with their interests.</p>
+        <p class="reveal">This independent redesign explores how a more intentional visual identity, intuitive information architecture, and user-centered discovery experience can reduce barriers to entry, streamline user decision-making, and communicate the creativity and immersive experiences that define Insomniac's brand.</p>
+        <dl class="cs-meta reveal">
+          <div><dt>Project type</dt><dd>Independent conceptual website redesign</dd></div>
+          <div><dt>Role</dt><dd>UI/UX Designer</dd></div>
+          <div><dt>Industry</dt><dd>Entertainment, live events, music</dd></div>
+          <div><dt>Focus</dt><dd>Brand communication, product discovery, information architecture, visual design</dd></div>
+          <div><dt>Target audience</dt><dd>Prospective and existing electronic music event attendees</dd></div>
+          <div><dt>Research methods</dt><dd>Heuristic evaluation, user interviews, usability testing</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- ───────── before / after ───────── -->
+    <section class="cs-sec cs-wide" id="before-after">
+      <div class="cs-pair">
+        <figure class="cs-fig "><div class="frame "><i></i><video src="assets/insomniac/before-scroll.mp4" poster="assets/insomniac/before-hero.jpg" muted loop playsinline preload="none" aria-label="Screen recording of the original insomniac.com home page: rotating event advertisements, then rows of event posters"></video></div><figcaption><b>Before</b> · insomniac.com</figcaption></figure>
+        <figure class="cs-fig "><div class="frame "><i></i><video src="assets/insomniac/after-scroll.mp4" poster="assets/insomniac/after-hero.jpg" muted loop playsinline preload="none" aria-label="Screen recording scrolling through the redesigned home page from the hero to the footer"></video></div><figcaption><b>After</b> · the redesign</figcaption></figure>
+      </div>
+    </section>
+
+    <!-- ───────── problems ───────── -->
+    <section class="cs-sec cs-split" id="problems">
+      <div class="cs-label"><span>Problems</span><em>(01)</em></div>
+      <div class="cs-body">
+        <h2 class="reveal">An event promotion platform, not an introduction</h2>
+        <ol class="cs-cards cs-cards--3">
+          <li class="reveal"><span>01</span><h3>Unclear value proposition</h3><p>The homepage prioritizes individual event advertisements over an introduction to Insomniac's identity, industry, or broader offerings.</p></li>
+          <li class="reveal"><span>02</span><h3>Fragmented information architecture</h3><p>Insomniac's festivals, nightlife venues, concerts, radio stations, music labels, and merchandise are distributed across different sections and destinations, obscuring the breadth of its ecosystem.</p></li>
+          <li class="reveal"><span>03</span><h3>High interaction cost</h3><p>Users must navigate multiple festival-specific pages to understand the differences between experiences, increasing the effort required to make informed decisions.</p></li>
+        </ol>
+      </div>
+    </section>
+    <section class="cs-sec cs-wide">
+      <div class="cs-pair">
+        <figure class="cs-fig "><div class="frame "><i></i><img src="assets/insomniac/before-hero.jpg" alt="Original insomniac.com hero: a full-width advertisement for Dreamstate Southern California with Buy Tickets and View Site buttons" loading="lazy"></div><figcaption>The original hero: a rotating selection of event advertisements</figcaption></figure>
+        <figure class="cs-fig "><div class="frame "><i></i><img src="assets/insomniac/before-mid.jpg" alt="Original insomniac.com below the hero: rows of festival logos and event posters with little explanation" loading="lazy"></div><figcaption>Below it: festival names and posters, each leading to a separate site</figcaption></figure>
+      </div>
+    </section>
+
+    <!-- ───────── research ───────── -->
+    <section class="cs-sec cs-split" id="research">
+      <div class="cs-label"><span>User research</span><em>(02)</em></div>
+      <div class="cs-body">
+        <h2 class="reveal">What people at three levels of familiarity told me</h2>
+        <ol class="cs-cards cs-cards--3">
+          <li class="reveal"><span>Unfamiliar</span><p>Unfamiliar users were lost viewing the website, with no clue what the company does and the difference between different events.</p></li>
+          <li class="reveal"><span>Semifamiliar</span><p>Semifamiliar users reported surprise at the wide array of different events, confusion with what some unfamiliar events were like, and annoyance with constant redirects to different websites when trying to learn about events they were unfamiliar with.</p></li>
+          <li class="reveal"><span>Familiar</span><p>Familiar users found the website shockingly dated compared to the relevance and widespread popularity of their events.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ───────── opportunity + goals ───────── -->
+    <section class="cs-sec cs-quote" id="opportunity">
+      <p class="eyebrow reveal">Opportunity (03)</p>
+      <blockquote class="reveal">How might we make Insomniac's identity and products more accessible, discoverable, and memorable?</blockquote>
+    </section>
+    <section class="cs-sec cs-split" id="goals">
+      <div class="cs-label"><span>Goals</span><em>(04)</em></div>
+      <div class="cs-body">
+        <ol class="cs-goals">
+          <li class="reveal">Establish an immediate value proposition and communicate the company's identity.</li>
+          <li class="reveal">Create a cohesive information architecture that communicates the breadth of Insomniac's ecosystem.</li>
+          <li class="reveal">Reduce interaction costs and help users identify experiences aligned with their preferences.</li>
+          <li class="reveal">Translate the immersive nature of live events into a digital experience.</li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ───────── design solutions ───────── -->
+    <div id="solutions"></div>
+    <section class="cs-sec cs-sol">
+      <p class="eyebrow reveal">Solution (01)</p>
+      <h2 class="reveal">Establishing a clear value proposition</h2>
+      <div class="cs-cols reveal">
+        <p>The original homepage introduces visitors to Insomniac through a rotating selection of event advertisements. Although this supports individual event promotions, it doesn’t establish an overarching brand identity. I replaced this promotion-led hero with a cinematic brand introduction centered around a clear value proposition.</p>
+        <p>The headline communicates Insomniac's industry and emphasizes the experience and nature of its offerings. Festival footage provides visual context, showcasing the production, energy, and human connection that distinguish its live experiences. The redesigned hero maintains a stable textual focal point while the supporting visuals communicate different dimensions of the brand (vibe).</p>
+      </div>
+      <div class="cs-pair">
+        <figure class="cs-fig "><div class="frame "><i></i><img src="assets/insomniac/before-hero.jpg" alt="Original hero: an advertisement for a single festival" loading="lazy"></div><figcaption><b>Before</b> · promotion-led hero</figcaption></figure>
+        <figure class="cs-fig "><div class="frame "><i></i><img src="assets/insomniac/after-hero.jpg" alt="Redesigned hero: festival footage behind the headline “Where electronic music comes to life”" loading="lazy"></div><figcaption><b>After</b> · a brand introduction with one stable headline</figcaption></figure>
+      </div>
+    </section>
+
+    <section class="cs-sec cs-sol">
+      <p class="eyebrow reveal">Solution (02)</p>
+      <h2 class="reveal">Simplifying brand architecture</h2>
+      <div class="cs-cols reveal">
+        <p>Insomniac's offerings extend beyond festivals, yet the breadth of its business ecosystem is not immediately apparent to unfamiliar visitors. The global navigation has six categories: Festivals, Clubs, Concerts, Radio, Records, and Merchandise.</p>
+        <p>Rather than requiring users to navigate multiple pages to discover these offerings, the redesign introduces each category directly on the homepage through dedicated content sections. The sections are numbered and color-coded, establishing a consistent visual language while preserving the distinct identities of individual business areas. A persistent navigation bar at the top of the page allows users to access these sections regardless of their position on the page. This approach builds the offerings into the company's ecosystem, helping users construct a coherent mental model of Insomniac while reducing the effort associated with discovering its offerings.</p>
+      </div>
+      <div class="cs-pair">
+        <figure class="cs-fig "><div class="frame "><i></i><img src="assets/insomniac/after-clubs.jpg" alt="Redesign: the Clubs section, labelled 02 in blue, with a row of venue cards, followed by Concerts labelled 03 in yellow" loading="lazy"></div><figcaption>Numbered, colour-coded sections under a persistent six-item navigation</figcaption></figure>
+        <figure class="cs-fig "><div class="frame "><i></i><img src="assets/insomniac/after-records.jpg" alt="Redesign: Records and Merch side by side, labelled 05 and 06" loading="lazy"></div><figcaption>Records and Merch sit on the same page as everything else</figcaption></figure>
+      </div>
+    </section>
+
+    <section class="cs-sec cs-sol">
+      <p class="eyebrow reveal">Solution (03)</p>
+      <h2 class="reveal">Experiential festival discovery</h2>
+      <div class="cs-cols reveal">
+        <div>
+          <p>One of the main issues I identified with the original site was that festival discovery relied heavily on users' existing knowledge of individual festival brands. A festival name alone communicates little to someone unfamiliar with electronic music. Even brief descriptions may not adequately convey the atmosphere, musical identity, or artistic production that differentiate one experience from another.</p>
+          <p>I designed an immersive festival discovery carousel that introduces each festival through four complementary dimensions:</p>
+        </div>
+        <ol class="cs-dims">
+          <li><span><b>Visual identity:</b> Distinctive festival logos and corresponding visual treatments.</span></li>
+          <li><span><b>Experiential identity:</b> Festival-specific footage showcasing unique environments, crowds, performers, and production.</span></li>
+          <li><span><b>Musical identity:</b> Genre labels that communicate the festival's musical focus.</span></li>
+          <li><span><b>Artist recognition:</b> A continuously scrolling collection of representative artist logos that can provide familiar reference points.</span></li>
+        </ol>
+      </div>
+      <figure class="cs-fig cs-fig--big"><div class="frame "><i></i><video src="assets/insomniac/after-festivals.mp4" poster="assets/insomniac/after-festivals.jpg" muted loop playsinline preload="none" aria-label="Screen recording of the festival carousel stepping through EDC, Beyond Wonderland, Escape Halloween and Dreamstate, each with its own footage, logo, genre label and artist logos"></video></div><figcaption>The festival carousel: logo, footage, genre label and a scrolling row of artist logos for each festival</figcaption></figure>
+      <div class="cs-cols reveal">
+        <div>
+          <p>These dimensions allow users to develop an understanding of each festival without immediately navigating to its individual website.</p>
+          <p>Rather than presenting festivals as interchangeable products within a conventional card grid, the carousel gives each experience dedicated visual space while maintaining a consistent informational structure. The design reduces interaction costs while making festival discovery an engaging experience in itself.</p>
+        </div>
+        <div>
+          <p>Users may be familiar with individual electronic music artists without understanding the genre classifications associated with them. Rather than relying exclusively on genre terminology, incorporating artist logos provides users with an additional method of identifying relevant festivals through existing musical preferences.</p>
+          <p>For example, someone who recognizes Martin Garrix or Zedd may be drawn toward EDC, while someone familiar with Excision or Griz may prefer Beyond Wonderland. This design leverages recognition over recall and associative learning, using familiar artists as cognitive reference points for exploring unfamiliar festival brands.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="cs-sec cs-sol">
+      <p class="eyebrow reveal">Solution (04)</p>
+      <h2 class="reveal">Separating exploration from transactional intent</h2>
+      <div class="cs-cols reveal">
+        <div>
+          <p>While the redesign prioritizes brand comprehension and experience discovery, it’s just important to accommodate users who arrive with a specific event or purchasing intention. I separated experiential content from transactional content, creating dedicated sections for newly announced events, upcoming concerts, and the broader event calendar.</p>
+          <p>The "Just Announced" section retains the commercial value of event promotions without requiring advertisements and purchase redirects to function as the company's primary introduction. This section also includes exclusively festivals, which tend to be priced much higher than their other event tickets, and may therefore be less accessible to new users.</p>
+        </div>
+        <div>
+          <p>The upcoming events interface adopts a more restrained visual treatment, prioritizing scannability and consistency. Event dates, names, categories, locations, age restrictions, and ticketing actions are presented in a standardized row structure. Users can filter events by Festivals, Clubs, or Concerts, with visible result counts and color-coded categories providing immediate feedback.</p>
+          <p>This creates two complementary browsing experiences: an expressive discovery journey for exploratory users and an efficient, task-oriented interface for users who are ready to take action.</p>
+        </div>
+      </div>
+      <div class="cs-pair">
+        <figure class="cs-fig "><div class="frame "><i></i><img src="assets/insomniac/after-announced.jpg" alt="Redesign: the Just Announced section, a scrolling row of festival posters" loading="lazy"></div><figcaption>“Just Announced” keeps event promotion, below the introduction</figcaption></figure>
+        <figure class="cs-fig "><div class="frame "><i></i><video src="assets/insomniac/after-events.mp4" poster="assets/insomniac/after-events.jpg" muted loop playsinline preload="none" aria-label="Screen recording of the upcoming events list being filtered by Festivals, Clubs and Concerts, with the result counts updating"></video></div><figcaption>Upcoming events: one row structure, filters with result counts</figcaption></figure>
+      </div>
+    </section>
+
+    <section class="cs-sec cs-sol">
+      <p class="eyebrow reveal">Solution (05)</p>
+      <h2 class="reveal">Communicating business diversity and lasting engagement</h2>
+      <div class="cs-cols reveal">
+        <div>
+          <p>To communicate the breadth of Insomniac's business ecosystem, I introduced dedicated sections for its club venues, concerts, and brand partnerships. Instead of applying an identical layout to every business area, I adapted the information hierarchy to the user's likely intention within each section. This approach establishes a consistent parent-brand identity while allowing different offerings to communicate their individual value propositions.</p>
+          <p>Insomniac's relationship with its audience also extends far beyond the duration of a festival. I wanted the redesigned website to communicate how its media, music, and merchandise offerings complement its live experiences.</p>
+        </div>
+        <div>
+          <p>The "Recent Nights" section allows visitors to discover festival aftermovies and recorded performances, giving unfamiliar users additional opportunities to understand what these events are like. The Insomniac Radio section allows users to relive their festival experience with uploaded festival recordings and artist-led radio channels.</p>
+          <p>Together, these sections communicate an interconnected ecosystem that supports engagement before, during, and after an event, creating opportunities for continued engagement and cross-discovery across Insomniac's different offerings.</p>
+        </div>
+      </div>
+      <div class="cs-trio">
+        <figure class="cs-fig "><div class="frame "><i></i><img src="assets/insomniac/after-partners.jpg" alt="Redesign: the Better Together partnerships section featuring a collaboration event" loading="lazy"></div><figcaption>Brand partnerships</figcaption></figure>
+        <figure class="cs-fig "><div class="frame "><i></i><img src="assets/insomniac/after-nights.jpg" alt="Redesign: the Recent Nights section, a grid of festival aftermovies and recorded sets" loading="lazy"></div><figcaption>“Recent Nights”: aftermovies and recorded performances</figcaption></figure>
+        <figure class="cs-fig "><div class="frame "><i></i><img src="assets/insomniac/after-radio.jpg" alt="Redesign: the Insomniac Radio section with festival live sets" loading="lazy"></div><figcaption>Insomniac Radio: festival recordings and artist-led channels</figcaption></figure>
+      </div>
+    </section>
+
+    <!-- ───────── final design ───────── -->
+    <section class="cs-sec cs-final" id="final">
+      <p class="eyebrow reveal">Final design</p>
+      <h2 class="reveal">The whole page, before and after</h2>
+      <div class="cs-pair cs-pair--tall">
+        <figure class="cs-fig "><div class="frame "><i></i><div class="cs-scroll" tabindex="0" role="img" aria-label="Full-length capture of the original insomniac.com home page. Scroll inside to see all of it."><img src="assets/insomniac/before-full.jpg" alt="" loading="lazy"></div></div><figcaption><b>Before</b> · scroll inside the frame</figcaption></figure>
+        <figure class="cs-fig "><div class="frame "><i></i><div class="cs-scroll" tabindex="0" role="img" aria-label="Full-length capture of the redesigned home page. Scroll inside to see all of it."><img src="assets/insomniac/after-full.jpg" alt="" loading="lazy"></div></div><figcaption><b>After</b> · scroll inside the frame</figcaption></figure>
+      </div>
+      <div class="page__actions"><a class="btn" href="https://insomniac-mu.vercel.app/" target="_blank" rel="noopener">Live Website <span>↗</span></a></div>
+    </section>
+
+    <!-- ───────── reflection ───────── -->
+    <section class="cs-sec cs-split" id="reflection">
+      <div class="cs-label"><span>Reflection</span></div>
+      <div class="cs-body">
+        <p class="reveal">This project challenged me to explore how digital interfaces communicate the value of products that are fundamentally experiential. When designing for entertainment, functionality alone is insufficient. Users must be able to understand what an experience offers, imagine themselves participating in it, and develop enough confidence to take the next step.</p>
+        <p class="cs-takeaway reveal">My greatest takeaway was that good product discovery does not simply present users with options. It gives them the context necessary to develop preferences in the first place.</p>
+      </div>
+    </section>
+
+    <!-- ───────── next ───────── -->
+    <section class="cs-sec cs-next">
+      <p class="eyebrow">Next case study</p>
+      <a href="lsac.html"><b>LSAC redesign:</b> Uncomplicating a complicated process <span>↗</span></a>
+    </section>
+  </main>
+
+  <section class="contact">
+    <p class="eyebrow">Contact</p>
+    <h2>hmu</h2>
+    <a class="mail" href="mailto:catherineyang0610@gmail.com">catherineyang0610@gmail.com</a>
+    <footer>
+      <span>© 2026 Catherine Yang · Los Angeles, CA</span>
+      <span><a href="https://www.linkedin.com/in/cyang2705" target="_blank" rel="noopener">LinkedIn</a> · <a href="#">Résumé</a></span>
+      <a href="index.html">Back to home ↑</a>
+    </footer>
+  </section>
+  <script src="main.js"></script>
+</body>
+</html>

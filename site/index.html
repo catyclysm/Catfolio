@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Catherine Yang — Interdisciplinary Designer</title>
+  <meta name="description" content="Catherine Yang — interdisciplinary researcher, designer and problem solver working across branding, UX and product design.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@800&family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="#hero"><img src="assets/name.png" alt="Catherine Yang"></a>
+    <nav>
+      <a href="about.html">About</a><a href="#works">Work</a><a href="#experience">Experience</a><a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ───────────── hero: four words, four behaviours ───────────── -->
+    <section id="hero" class="hero" aria-label="Curiosity, creativity, research, design">
+      <div class="row row--1">
+        <div class="word curiosity" id="curiosity" role="img" aria-label="Curiosity">
+          <img src="assets/curiosity-hi.png" alt="">
+        </div>
+        <div class="word creativity" id="creativity" role="img" aria-label="Creativity">
+          <img src="assets/creativity-1-v2.jpg" alt="" class="on">
+          <img src="assets/creativity-2-v2.jpg" alt="">
+          <img src="assets/creativity-3-v2.jpg" alt="">
+          <img src="assets/creativity-4.png" alt="" class="ink">
+          <img src="assets/creativity-5-v3.jpg" alt="" class="tight">
+        </div>
+      </div>
+
+      <div class="row row--2">
+        <div class="word research" id="research" role="img" aria-label="Research"><div class="research__sprite"></div></div>
+        <div class="word design" id="design" role="img" aria-label="Design">
+          <svg viewBox="10 10 740 310" xmlns="http://www.w3.org/2000/svg">
+            <g class="spec-corners">
+              <rect x="10" y="10" width="50" height="50"/><rect x="700" y="10" width="50" height="50"/>
+              <rect x="10" y="270" width="50" height="50"/><rect x="700" y="270" width="50" height="50"/>
+            </g>
+            <g class="spec-frame">
+              <rect x="10" y="10" width="740" height="310"/>
+              <line x1="60" y1="10" x2="60" y2="320"/><line x1="700" y1="10" x2="700" y2="320"/>
+              <line x1="10" y1="60" x2="750" y2="60"/><line x1="10" y1="270" x2="750" y2="270"/>
+            </g>
+            <g class="spec-labels">
+              <text x="35" y="39">0.2X</text><text x="725" y="39">0.2X</text>
+              <text x="35" y="299">0.2X</text><text x="725" y="299">0.2X</text>
+              <text x="380" y="39" id="specW">3.0X</text><text x="35" y="169">X</text>
+              <text x="725" y="165" transform="rotate(90 725 165)">Center line</text>
+            </g>
+            <text id="designText" class="spec-text" x="78" y="221">design</text>
+            <g id="specGuides" class="spec-guides"></g>
+            <g id="specCross" class="spec-cross">
+              <line id="crossV" y1="10" y2="320"/><line id="crossH" x1="10" x2="750"/>
+              <rect id="crossTagBg" width="92" height="20" rx="3"/><text id="crossTag"></text>
+            </g>
+          </svg>
+        </div>
+      </div>
+      <p class="hint">Scroll <span>↓</span></p>
+    </section>
+
+    <!-- ───────────── intro + lanyard ───────────── -->
+    <section id="intro" class="intro">
+      <div class="intro__text">
+        <p class="eyebrow reveal">(01) Introduction</p>
+        <h2 class="reveal">Hi, I'm Cat!<br>I think outside the <span class="box" id="box" role="img" aria-label="box"></span> to create inside the screen</h2>
+        <p class="intro__sub reveal">I'm an interdisciplinary researcher, designer, and problem solver. I love challenging problems that are often overlooked or feel impossible to solve.</p>
+        <a class="btn reveal" href="about.html">More About Me <span>↗</span></a>
+      </div>
+      <div class="lanyard" id="lanyard">
+        <button class="badge" id="badge" type="button" aria-label="Catherine Yang's ID badge. Drag to swing it, click to flip it over." aria-pressed="false">
+          <svg class="badge__hw" viewBox="0 0 60 84" aria-hidden="true">
+            <defs>
+              <linearGradient id="metal" x1="0" x2="1" y1="0" y2="0">
+                <stop offset="0" stop-color="#6f7278"/><stop offset=".28" stop-color="#f4f5f6"/><stop offset=".5" stop-color="#a9acb1"/><stop offset=".74" stop-color="#eceded"/><stop offset="1" stop-color="#5f6267"/>
+              </linearGradient>
+              <linearGradient id="metalV" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0" stop-color="#f4f5f6"/><stop offset=".5" stop-color="#9da0a6"/><stop offset="1" stop-color="#e3e4e6"/>
+              </linearGradient>
+            </defs>
+            <!-- D-ring -->
+            <path d="M9 3 V9 A21 20 0 0 0 51 9 V3" fill="none" stroke="#3c3e42" stroke-width="5.6" stroke-linecap="round"/>
+            <path d="M9 3 V9 A21 20 0 0 0 51 9 V3" fill="none" stroke="url(#metal)" stroke-width="4" stroke-linecap="round"/>
+            <!-- swivel -->
+            <circle cx="30" cy="29" r="5.2" fill="none" stroke="#3c3e42" stroke-width="4.6"/>
+            <circle cx="30" cy="29" r="5.2" fill="none" stroke="url(#metalV)" stroke-width="3"/>
+            <rect x="26.5" y="34" width="7" height="9" rx="2" fill="url(#metal)" stroke="#3c3e42" stroke-width=".8"/>
+            <!-- lobster clasp -->
+            <path d="M30 43 C21 47 19.500 60 23 70 C25.500 77.500 34.500 78 36.500 71 C37.500 67 37 63 35.500 60" fill="none" stroke="#3c3e42" stroke-width="5.4" stroke-linecap="round"/>
+            <path d="M30 43 C21 47 19.500 60 23 70 C25.500 77.500 34.500 78 36.500 71 C37.500 67 37 63 35.500 60" fill="none" stroke="url(#metal)" stroke-width="3.8" stroke-linecap="round"/>
+            <path d="M30.500 44 C37 47 38.500 54 36 60" fill="none" stroke="#3c3e42" stroke-width="4.200" stroke-linecap="round"/>
+            <path d="M30.500 44 C37 47 38.500 54 36 60" fill="none" stroke="url(#metalV)" stroke-width="2.800" stroke-linecap="round"/>
+            <circle cx="38.500" cy="51" r="2.200" fill="url(#metalV)" stroke="#3c3e42" stroke-width=".8"/>
+          </svg>
+          <span class="badge__inner">
+            <span class="badge__shadow" aria-hidden="true"></span>
+            <span class="badge__face badge__front">
+              <span class="badge__name">Catherine Yang</span>
+              <img src="assets/catherine.jpg" alt="Portrait of Catherine Yang" draggable="false">
+              <span class="badge__role">Interdisciplinary Designer</span>
+            </span>
+            <span class="badge__face badge__back">
+              <span class="badge__no">ID — 0610</span>
+              <span class="badge__stickers" aria-hidden="true"><img class="sticker sticker--cat-star" src="assets/sticker-cat-star.png" alt="" draggable="false"><img class="sticker sticker--cat-sit" src="assets/sticker-cat-sit.png" alt="" draggable="false"><img class="sticker sticker--cat-look" src="assets/sticker-cat-look.png" alt="" draggable="false"><img class="sticker sticker--cat-stretch" src="assets/sticker-cat-stretch.png" alt="" draggable="false"><img class="sticker sticker--heart-dots" src="assets/sticker-heart-dots.png" alt="" draggable="false"><img class="sticker sticker--flower" src="assets/sticker-flower.png" alt="" draggable="false"></span>
+              <span class="badge__skills">Branding, UX, and Product Design</span>
+            </span>
+          </span>
+        </button>
+        <canvas id="strap" aria-hidden="true"></canvas>
+        <p class="lanyard__hint">Drag me · click to flip</p>
+      </div>
+    </section>
+
+    <!-- ───────────── featured work ───────────── -->
+    <section id="works" class="block work">
+      <p class="eyebrow reveal">(02) Featured Work</p>
+      <div class="work__grid">
+        <article class="case case--big reveal" style="--bg: radial-gradient(120% 90% at 20% 0%, #5b2bd6 0%, #1b0f4a 55%, #0a0620 100%);">
+          <div class="case__media">
+            <div class="ribbon" aria-hidden="true"><div class="ribbon__track" data-ribbon="✦ 6 min read"></div></div>
+            <div class="browser"><i></i><img src="assets/work-insomniac.jpg" alt="Insomniac redesign home page: an aerial festival photo under the headline “Where electronic music comes to life”" loading="lazy"></div>
+            <a class="chip" href="https://insomniac-mu.vercel.app/" target="_blank" rel="noopener">Live Website</a>
+          </div>
+          <div class="case__body">
+            <p class="case__no">Case study 01</p>
+            <h3><b>Insomniac redesign:</b> Translating immersive experiences into digital</h3>
+            <p class="case__tags"><span>Web</span><span>UX redesign</span><span>Concept</span></p>
+            <a class="btn" href="insomniac.html">View Case Study <span>↗</span></a>
+          </div>
+        </article>
+
+        <div class="work__stack">
+          <article class="case case--row reveal" style="--bg: linear-gradient(150deg, #2d57a8, #142a5c);">
+            <div class="case__media">
+              <div class="ribbon" aria-hidden="true"><div class="ribbon__track" data-ribbon="✦ 4 min read"></div></div>
+              <div class="browser"><i></i><img src="assets/work-lsac.jpg" alt="LSAC redesign: a law school application dashboard listing what needs action" loading="lazy"></div>
+              <a class="chip" href="https://lsac-five.vercel.app/" target="_blank" rel="noopener">Live Website</a>
+            </div>
+            <div class="case__body">
+              <p class="case__no">Case study 02</p>
+              <h3><b>LSAC redesign:</b> Uncomplicating a complicated process</h3>
+              <p class="case__tags"><span>Web</span><span>Product design</span><span>Concept</span></p>
+              <a class="btn" href="lsac.html">View Case Study <span>↗</span></a>
+            </div>
+          </article>
+
+          <article class="case case--row reveal" style="--bg: linear-gradient(150deg, #c2142a, #3a060d 70%);">
+            <div class="case__media">
+              <div class="ribbon" aria-hidden="true"><div class="ribbon__track" data-ribbon="✦ Fan site"></div></div>
+              <div class="browser"><i></i><img src="assets/work-arasaka.jpg" alt="Arasaka fan site: red and black corporate home page reading “Security. Power. Control.”" loading="lazy"></div>
+            </div>
+            <div class="case__body">
+              <p class="case__no">Project 03</p>
+              <h3><b>Arasaka fan site:</b> the corporation's website as it might look in 2077</h3>
+              <p class="case__tags"><span>Web</span><span>Visual design</span></p>
+              <a class="btn" href="https://arasaka-five.vercel.app/" target="_blank" rel="noopener">Visit Site <span>↗</span></a>
+            </div>
+          </article>
+
+          <article class="case case--row reveal" style="--bg: linear-gradient(150deg, #7a3b1d, #1f0d0a 75%);">
+            <div class="case__media">
+              <div class="ribbon" aria-hidden="true"><div class="ribbon__track" data-ribbon="✦ Passion project"></div></div>
+              <div class="browser"><i></i><img src="assets/work-mortal-gambit.jpg" alt="Mortal Gambit: a candle-lit chessboard behind the game's title screen" loading="lazy"></div>
+            </div>
+            <div class="case__body">
+              <p class="case__no">Project 04</p>
+              <h3><b>Mortal Gambit:</b> a two-player chess game where every kill leaves a mark</h3>
+              <p class="case__tags"><span>Game</span><span>Passion project</span></p>
+              <a class="btn" href="https://mortalgambit.vercel.app/" target="_blank" rel="noopener">Visit Site <span>↗</span></a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ───────────── experience ───────────── -->
+    <section id="experience" class="block">
+      <p class="eyebrow reveal">(03) Experience</p>
+      <ol class="list">
+        <li class="reveal"><span><em>Legal Assistant</em><br>Wilshire Law Firm</span><span>Supported consumer class action and data breach litigation: client communication, legal research and case updates for over 2,000 clients.</span><time>Jan 2026 — Jun 2026</time></li>
+        <li class="reveal"><span><em>Legal Assistant</em><br>Demidchik Law Firm</span><span>Managed high-volume immigration case files for corporate and individual clients, and processed client intake documentation.</span><time>Jan 2022 — Sep 2023</time></li>
+        <li class="reveal"><span><em>M.S. Negotiation and Conflict Resolution</em><br>Columbia University</span><span>Capstone research on exploitation in multilevel marketing networks, presented at the ACR-GNY 24th Annual Conference. SPS Fellowship Award.</span><time>Aug 2023 — May 2025</time></li>
+        <li class="reveal"><span><em>B.A. Psychology</em><br>California State University, Los Angeles</span><span>Early Entrance Program. Presidents’ Commission Scholars Grant.</span><time>Aug 2019 — May 2023</time></li>
+      </ol>
+    </section>
+
+    <!-- ───────────── contact ───────────── -->
+    <section id="contact" class="contact">
+      <p class="eyebrow reveal">(04) Contact</p>
+      <h2 class="reveal">hmu</h2>
+      <a class="mail reveal" href="mailto:catherineyang0610@gmail.com">catherineyang0610@gmail.com</a>
+      <footer>
+        <span>© 2026 Catherine Yang · Los Angeles, CA</span>
+        <span><a href="https://www.linkedin.com/in/cyang2705" target="_blank" rel="noopener">LinkedIn</a> · <a href="#">Résumé</a></span>
+        <a href="#hero">Back to top ↑</a>
+      </footer>
+    </section>
+  </main>
+
+  <!-- magnifying glass that replaces the cursor over "curiosity" -->
+  <div class="mag" id="mag" aria-hidden="true">
+    <div class="mag__glass" id="magGlass"></div>
+    <img src="assets/magnifier.png" alt="">
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>

@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About — Catherine Yang</title>
+  <meta name="description" content="About Catherine Yang, an interdisciplinary researcher, designer and problem solver.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@800&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="index.html"><img src="assets/name.png" alt="Catherine Yang"></a>
+    <nav>
+      <a href="about.html" aria-current="page">About</a><a href="index.html#works">Work</a><a href="index.html#experience">Experience</a><a href="index.html#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page about">
+      <div class="about__text">
+        <h1>Hi, I'm Cat!</h1>
+        <div class="about__story">
+        <p>I've always been drawn to problems that don't have obvious answers. When I was three years old, I wanted to invent <span lang="zh-Hant">長生不老藥</span>, an elixir of immortality, for my grandparents. I spent hours tinkering around in their bathroom, mixing toothpaste, foot cream, and face wash into my magical concoction. When they went to drink it, my conscience got the better of me, and I told them they probably shouldn't. Maybe it would've worked. We'll never know. <span class="nowrap">¯\_(ツ)_/¯</span></p>
+        <p>My curiosity led me into research pathways. From gene editing to population surveys to conflict mapping, I learned how to ask better questions and uncover problems hiding beneath the surface. But finding problems was only the beginning. I wanted to actually solve them. To bring my ideas to life.</p>
+        <p>AI changed what I believed was possible. When I first started experimenting with it, I felt the boundaries of my world expanding. I can finally bring together my interests in psychology, systems thinking, creative exploration, and technology. The elixir of immortality remains in beta.</p>
+      </div>
+      </div>
+      <!-- scattered polaroids: add a caption inside .polaroid__caption if wanted -->
+      <div class="scatter" id="scatter">
+        <button class="polaroid" type="button" style="--x: 0%; --y: 2%; --r: -14deg;" aria-label="A tabby cat peering out of a dark cabinet. Click to enlarge, drag to move." aria-pressed="false">
+          <span class="polaroid__photo"><img src="assets/about/polaroid-cat.jpg" alt="" draggable="false"></span><span class="polaroid__caption"><img src="assets/about/caption-cat.png" alt="Millia" draggable="false"></span>
+        </button>
+        <button class="polaroid" type="button" style="--x: 34%; --y: 0%; --r: 9deg;" aria-label="A chess game in progress on a red board at an outdoor table. Click to enlarge, drag to move." aria-pressed="false">
+          <span class="polaroid__photo"><img src="assets/about/polaroid-chess.jpg" alt="" draggable="false"></span><span class="polaroid__caption"><img src="assets/about/caption-chess.png" alt="Perfect combo" draggable="false"></span>
+        </button>
+        <button class="polaroid" type="button" style="--x: 60%; --y: 8%; --r: -6deg;" aria-label="A lit-up carousel at night. Click to enlarge, drag to move." aria-pressed="false">
+          <span class="polaroid__photo"><img src="assets/about/polaroid-carousel.jpg" alt="" draggable="false"></span><span class="polaroid__caption"><img src="assets/about/caption-carousel.png" alt="Happiest place" draggable="false"></span>
+        </button>
+        <button class="polaroid" type="button" style="--x: 14%; --y: 27%; --r: 21deg;" aria-label="Cat helping a table of children with a craft project. Click to enlarge, drag to move." aria-pressed="false">
+          <span class="polaroid__photo"><img src="assets/about/polaroid-volunteering.jpg" alt="" draggable="false"></span><span class="polaroid__caption"><img src="assets/about/caption-volunteering.png" alt="Environmental volunteering in Costa Rica" draggable="false"></span>
+        </button>
+        <button class="polaroid" type="button" style="--x: 50%; --y: 35%; --r: -17deg;" aria-label="Yellow smiley stress toys arranged on the shelves of a fridge. Click to enlarge, drag to move." aria-pressed="false">
+          <span class="polaroid__photo"><img src="assets/about/polaroid-fridge.jpg" alt="" draggable="false"></span><span class="polaroid__caption"><img src="assets/about/caption-fridge.png" alt="EEP “stress toys”" draggable="false"></span>
+        </button>
+        <button class="polaroid" type="button" style="--x: 2%; --y: 55%; --r: 5deg;" aria-label="An ink drawing of a skeleton in a suit smelling a rose. Click to enlarge, drag to move." aria-pressed="false">
+          <span class="polaroid__photo"><img src="assets/about/polaroid-skeleton.jpg" alt="" draggable="false"></span><span class="polaroid__caption"><img src="assets/about/caption-skeleton.png" alt="Inktober" draggable="false"></span>
+        </button>
+        <button class="polaroid" type="button" style="--x: 40%; --y: 60%; --r: -9deg;" aria-label="A CyberPatriot score report showing 100 out of 100 points. Click to enlarge, drag to move." aria-pressed="false">
+          <span class="polaroid__photo"><img src="assets/about/polaroid-cyberpatriot.jpg" alt="" draggable="false"></span><span class="polaroid__caption"><img src="assets/about/caption-cyberpatriot.png" alt="1st place cyberpatriots!" draggable="false"></span>
+        </button>
+      </div>
+    </section>
+    <div class="scatter__backdrop" id="scatterBackdrop" hidden></div>
+
+    <!-- ARCHIVED (temporarily hidden): the "Path to UX" timeline. Remove the `hidden` attribute below to bring it back. -->
+    <section class="path" hidden>
+      <h2>Path to UX</h2>
+      <ol class="path__list">
+        <li class="path__item reveal">
+          <div class="path__when"><span class="path__year">2019</span><p>I entered California State University, Los Angeles at 15 years old through the Early Entrance Program and studied for a Bachelor of Arts in Psychology, graduating in 2023.</p></div>
+          <div class="path__what"><h3>Psychology at Cal State LA</h3><img src="assets/about/path-csula.jpg" alt="Cat in a graduation cap holding bouquets at her Cal State LA commencement" loading="lazy"></div>
+        </li>
+        <li class="path__item reveal">
+          <div class="path__when"><span class="path__year">2023</span><p>I began a Master of Science in Negotiation and Conflict Resolution at Columbia University with a School of Professional Studies Fellowship Award.</p></div>
+          <div class="path__what"><h3>Conflict resolution at Columbia</h3><img src="assets/about/path-columbia.jpg" alt="Cat in a light-blue Columbia gown and cap, sitting on stone steps with a bouquet" loading="lazy"></div>
+        </li>
+        <li class="path__item reveal">
+          <div class="path__when"><span class="path__year">2025</span><p>For my capstone, “Exploitation in Multilevel Marketing Networks: The Costs of Joining Amway”, I mapped a recruitment network using dynamical systems and social network analysis, and presented it to over 200 conflict resolution practitioners at the ACR-GNY annual conference.</p></div>
+          <div class="path__what"><h3>Mapping a network</h3><img class="path__diagram" src="assets/about/path-capstone.png" alt="Network map from the capstone: a pyramid of Amway distributors from newly recruited downline up to diamond-tier members and Amway corporate, linked to the motivational tools business, regulators, media and recovering victims" loading="lazy"></div>
+        </li>
+        <li class="path__item reveal">
+          <div class="path__when"><span class="path__year">2026</span><p>At Wilshire Law Firm I supported consumer class action and data breach litigation, keeping more than 2,000 clients updated on their cases.</p></div>
+          <div class="path__what"><h3>Class action and data breach litigation</h3><img src="assets/about/path-wilshire-v2.jpg" alt="Cat at a desk in an office, wearing glasses and a blazer" loading="lazy"></div>
+        </li>
+      </ol>
+    </section>
+  </main>
+
+  <section class="contact">
+    <p class="eyebrow">Contact</p>
+    <h2>hmu</h2>
+    <a class="mail" href="mailto:catherineyang0610@gmail.com">catherineyang0610@gmail.com</a>
+    <footer>
+      <span>© 2026 Catherine Yang · Los Angeles, CA</span>
+      <span><a href="https://www.linkedin.com/in/cyang2705" target="_blank" rel="noopener">LinkedIn</a> · <a href="#">Résumé</a></span>
+      <a href="index.html">Back to home ↑</a>
+    </footer>
+  </section>
+  <script src="main.js"></script>
+</body>
+</html>
