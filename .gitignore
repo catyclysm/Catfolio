@@ -15,3 +15,7 @@ site/assets/creativity-3.jpg
 site/assets/creativity-5.jpg
 site/assets/creativity-5-v2.jpg
 site/assets/curiosity-lo.png
+
+# Other repositories that were cloned inside this folder; not part of this site
+/Portfolio/
+/catfolio/
