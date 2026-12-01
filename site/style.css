@@ -276,6 +276,7 @@ footer a:hover { color: var(--paper); }
 .polaroid__photo img { width: 100%; height: 100%; object-fit: cover; pointer-events: none; }
 .polaroid__caption { display: flex; align-items: center; justify-content: center; aspect-ratio: 86 / 24; text-align: center; font-size: clamp(9px, .9vw, 12px); color: #3d3b36; }
 .polaroid__caption img { max-width: 88%; max-height: 86%; width: auto; height: auto; pointer-events: none; }   /* handwritten caption, scanned */
+.polaroid__caption img[src*="caption-robotics"], .polaroid__caption img[src*="caption-cat"] { max-width: 46%; max-height: 44%; }   /* short words: keep them the same scale as the longer captions */
 .scatter__backdrop { position: fixed; inset: 0; z-index: 40; cursor: zoom-out; }   /* invisible click-catcher while a card is zoomed */
 
 /* path timeline */
